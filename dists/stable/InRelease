@@ -8,34 +8,34 @@ Codename: stable
 Version: 1.0
 Architectures: amd64 all
 Components: main
-Date: Tue, 29 Dec 2026 12:36:24 +0000
+Date: Tue, 29 Dec 2026 13:53:00 +0000
 Description: Signed APT repository for Kyocera Printer Manager
 MD5Sum:
- d188687172c68a73149234799e989eaf            13411 main/binary-all/Packages
- 2ae5182c175f3e65fa84d189756aeae7             2248 main/binary-all/Packages.gz
- d188687172c68a73149234799e989eaf            13411 main/binary-amd64/Packages
- 2ae5182c175f3e65fa84d189756aeae7             2248 main/binary-amd64/Packages.gz
+ df0c05ed1af1e890738ab83f3de582f6            14201 main/binary-all/Packages
+ 79818dc6d95419e7202c215f2ecbcc43             2355 main/binary-all/Packages.gz
+ df0c05ed1af1e890738ab83f3de582f6            14201 main/binary-amd64/Packages
+ 79818dc6d95419e7202c215f2ecbcc43             2355 main/binary-amd64/Packages.gz
 SHA1:
- d60ba0814d1e4f0537a59408b7adbc7bcc30f893            13411 main/binary-all/Packages
- 90960f8cc939f48a77347193d0e6d7498d21a832             2248 main/binary-all/Packages.gz
- d60ba0814d1e4f0537a59408b7adbc7bcc30f893            13411 main/binary-amd64/Packages
- 90960f8cc939f48a77347193d0e6d7498d21a832             2248 main/binary-amd64/Packages.gz
+ d096e701014e545641adb68baaac91c0671adcab            14201 main/binary-all/Packages
+ b45eb7930efd7c7713d7b46267d88eb337e738a7             2355 main/binary-all/Packages.gz
+ d096e701014e545641adb68baaac91c0671adcab            14201 main/binary-amd64/Packages
+ b45eb7930efd7c7713d7b46267d88eb337e738a7             2355 main/binary-amd64/Packages.gz
 SHA256:
- afcf50baee9a830829f3d3c47613b460b07cb645a4ebb1154ca26c8a1e9495b5            13411 main/binary-all/Packages
- 44feeeb2732718467faa8b76dca7bd780812e2dad6596a9edc64d34912d93bf6             2248 main/binary-all/Packages.gz
- afcf50baee9a830829f3d3c47613b460b07cb645a4ebb1154ca26c8a1e9495b5            13411 main/binary-amd64/Packages
- 44feeeb2732718467faa8b76dca7bd780812e2dad6596a9edc64d34912d93bf6             2248 main/binary-amd64/Packages.gz
+ 2cb9fd6d783718aeb16ad81aa3a37f441941405b41cb57861bd5a0f2de1d5662            14201 main/binary-all/Packages
+ 0f81525e100744ae5c31dea72f54b41d9be030f2ce22df9f065b07d87c6dead8             2355 main/binary-all/Packages.gz
+ 2cb9fd6d783718aeb16ad81aa3a37f441941405b41cb57861bd5a0f2de1d5662            14201 main/binary-amd64/Packages
+ 0f81525e100744ae5c31dea72f54b41d9be030f2ce22df9f065b07d87c6dead8             2355 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEExfgJ/wH/7p9Q3ZfMgjsPKBU5mAkFAmszqUgACgkQgjsPKBU5
-mAkoDQv/ejyrciZr9WsgAB4KZX7K8a5RTuzMgLLSgfmb/tP4gIQoXwC4ug0KEeAD
-vBZ9rq8VHzV52WJR1DuD5igQTIwQGb6IKvLTQaAodSJyE6/6VEAX0EQ3cA1O96xj
-c/DPSzedw62iqenZuwo0dWkF9h0LFqH5MS1gvQZZGT2mlXZHUIPn/WXfemOomIDV
-szdk6OmIURO6wRJAhAwzjSRSj6YwMIRpjvbSdVOxDhVCjqlTkFoZOscutF9ly28E
-MGSM0WtHGcJbf7bH9Paooht/B4DEtepfFOt4xKHR7f/rkpEn2adYVGicV7p0UI4D
-DWTvAtGMf7t5507ngClPZNQiRuL4el6TAol6bl0boMY0a8sH98i9JIOtgOQylF8L
-RJLyB80oplnLK1a5WjUbTvr2IzzzdppMnRydP16YTGxfJTjqREuzriOchXi9mrvR
-ZS3pA8ALvp9/CIfeQIFfxfpIVP5R3NjjCKNxKiLoZoceK4BrwKRI6j1b5mV0yMd4
-u6DYbswk
-=4Ddo
+iQGzBAEBCgAdFiEExfgJ/wH/7p9Q3ZfMgjsPKBU5mAkFAmszuzwACgkQgjsPKBU5
+mAk/HQv/XHSG8ilvy24jSDsBCyJR3mJiWVTnPi9dTMWen6UAdD5silmT6x2Dh1v5
+Mc61NPelSVnKu1TMMdy5nW7ntjF9p+nMP+rLUnDX/8fMZBFaL/Ch7psRHZKnULUZ
+sAkahnbWMrfQAO4Fy/U7FsP0aXwib2Rs8Fu2XC+zvLrUxIIoFGZiKm45nd2adza+
+i3+XzfDMQMBpBp6z2IDEhoS5s5PK+4RHgQIi7hzZBfnPVh9uZe+M8+NV3NsxAQKX
++AT8Y0OpQ7wO+SmYS00a2NdHacyVMSCgsYQw2XnQZtufX+XXbPmmPBiHoQ+Aqw1g
+mL0LIYkwGyHpeOa9MXaLnC4jzVC3zqCXmKhVzCIaRXJiJ9qP/Fz1jGuI3vPkMCpg
+viSEa1WrnF4NcrGyFXSh5tLMs04XvZWTQ83RFBDco/P4OCPE8pbqfHOSjqkSxmhP
+e8bH/e3GLtA7WJcaiBAIhkh1FPDGEH6CWygDZOWs2ihkYFIurASOofk7X2gb81Vz
+yr1UIel7
+=xrsI
 -----END PGP SIGNATURE-----

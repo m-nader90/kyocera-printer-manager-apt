@@ -233,6 +233,24 @@ Description: Kyocera printer counter collector and API forwarder
  and delivers them securely to the configured API.
 
 Package: kyocera-printer-manager
+Version: 1.7.25
+Architecture: all
+Maintainer: Takhayal <support@horus-center.org>
+Installed-Size: 3003
+Depends: python3 (>= 3.10), python3-pyqt5, python3-cryptography, python3-aiohttp, cups, cups-client, kmod, systemd, udev, acl, openssl
+Section: utils
+Priority: optional
+Homepage: https://horus-center.org/
+Filename: pool/main/k/kyocera-printer-manager/kyocera-printer-manager_1.7.25_all.deb
+Size: 3074740
+MD5sum: d8df17647a75f5be0cc7b5fa20f2ee09
+SHA1: 37951a05088eecd0c5be57881f2d93460fae58b7
+SHA256: 2ab9e4c7240c9761fd0c3da8e2f16c922e44c6e5eaf073200f09239d90605cb1
+Description: Kyocera printer counter collector and API forwarder
+ Discovers network and USB printers, collects counters, queues reports,
+ and delivers them securely to the configured API.
+
+Package: kyocera-printer-manager
 Version: 1.7.6
 Architecture: all
 Maintainer: Takhayal <support@horus-center.org>
