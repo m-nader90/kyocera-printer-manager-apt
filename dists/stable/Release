@@ -5,20 +5,20 @@ Codename: stable
 Version: 1.0
 Architectures: amd64 all
 Components: main
-Date: Mon, 09 Nov 2026 10:33:47 +0000
+Date: Tue, 29 Dec 2026 12:36:24 +0000
 Description: Signed APT repository for Kyocera Printer Manager
 MD5Sum:
- 44320ea5984635f68535d76ab83c3a96            12621 main/binary-all/Packages
- 171f682408ce229fea419a02b95aa220             2141 main/binary-all/Packages.gz
- 44320ea5984635f68535d76ab83c3a96            12621 main/binary-amd64/Packages
- 171f682408ce229fea419a02b95aa220             2141 main/binary-amd64/Packages.gz
+ d188687172c68a73149234799e989eaf            13411 main/binary-all/Packages
+ 2ae5182c175f3e65fa84d189756aeae7             2248 main/binary-all/Packages.gz
+ d188687172c68a73149234799e989eaf            13411 main/binary-amd64/Packages
+ 2ae5182c175f3e65fa84d189756aeae7             2248 main/binary-amd64/Packages.gz
 SHA1:
- 72755c85ab6e17e56d3d7bdff66ca6b1154660df            12621 main/binary-all/Packages
- 49a35e173a530ccbc57ca3f8975ffbd13238b485             2141 main/binary-all/Packages.gz
- 72755c85ab6e17e56d3d7bdff66ca6b1154660df            12621 main/binary-amd64/Packages
- 49a35e173a530ccbc57ca3f8975ffbd13238b485             2141 main/binary-amd64/Packages.gz
+ d60ba0814d1e4f0537a59408b7adbc7bcc30f893            13411 main/binary-all/Packages
+ 90960f8cc939f48a77347193d0e6d7498d21a832             2248 main/binary-all/Packages.gz
+ d60ba0814d1e4f0537a59408b7adbc7bcc30f893            13411 main/binary-amd64/Packages
+ 90960f8cc939f48a77347193d0e6d7498d21a832             2248 main/binary-amd64/Packages.gz
 SHA256:
- 52fc4b1d3e1781852e6395b95ec3b454d99c2b46507511906c29104254c204f0            12621 main/binary-all/Packages
- a30fd03e36a30a51c4534726ec711ab891feae9c40159bd488ddebb6ea5c1dcd             2141 main/binary-all/Packages.gz
- 52fc4b1d3e1781852e6395b95ec3b454d99c2b46507511906c29104254c204f0            12621 main/binary-amd64/Packages
- a30fd03e36a30a51c4534726ec711ab891feae9c40159bd488ddebb6ea5c1dcd             2141 main/binary-amd64/Packages.gz
+ afcf50baee9a830829f3d3c47613b460b07cb645a4ebb1154ca26c8a1e9495b5            13411 main/binary-all/Packages
+ 44feeeb2732718467faa8b76dca7bd780812e2dad6596a9edc64d34912d93bf6             2248 main/binary-all/Packages.gz
+ afcf50baee9a830829f3d3c47613b460b07cb645a4ebb1154ca26c8a1e9495b5            13411 main/binary-amd64/Packages
+ 44feeeb2732718467faa8b76dca7bd780812e2dad6596a9edc64d34912d93bf6             2248 main/binary-amd64/Packages.gz
